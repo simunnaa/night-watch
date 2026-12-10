@@ -1,0 +1,16 @@
+{
+  "name": "night-watch",
+  "version": "3.0.4",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env src/server.js",
+    "test": "node --test",
+    "replay": "node scripts/replay.js",
+    "preview": "node --env-file-if-exists=.env scripts/preview.js",
+    "check:gemini": "node --env-file-if-exists=.env scripts/check-gemini.js"
+  }
+}
